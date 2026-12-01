@@ -1,0 +1,4 @@
+<Bindings>
+	<Binding name="CLICK QuickTargetButton:LeftButton" header="QUICKTARGET" category="ADDONS">
+	</Binding>
+</Bindings>
